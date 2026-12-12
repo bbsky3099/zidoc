@@ -1520,7 +1520,7 @@
     }
   },
   "公制外螺纹环规清单表": {
-    "next_counter": 144,
+    "next_counter": 145,
     "entries": {
       "M1.2X0.2 6g": {
         "counter": 1,
@@ -2236,6 +2236,11 @@
         "counter": 143,
         "rel_path": "螺纹规清单/公制外螺纹环规清单表/M90X1  6g.jpg",
         "file_hash": "f37c11e0882f74750a6d81ad9c86449e"
+      },
+      "M90X2 6g": {
+        "counter": 144,
+        "rel_path": "螺纹规清单/公制外螺纹环规清单表/M90X2 6g.jpg",
+        "file_hash": "0d4a2c236557bbcaf3cb986ed9c820ee"
       }
     }
   }

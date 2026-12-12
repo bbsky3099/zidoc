@@ -552,7 +552,8 @@ const gaugeData = [
 { type: "公制外螺纹环规", fileName: "M78X2  6g", instrumentNumber: "TSH_GZ_TR-【M78X2  6g】-140", imagePath: "螺纹规清单/公制外螺纹环规清单表/M78X2   6g.jpg", status: "valid" },
 { type: "公制外螺纹环规", fileName: "M80X2  6g", instrumentNumber: "TSH_GZ_TR-【M80X2  6g】-141", imagePath: "螺纹规清单/公制外螺纹环规清单表/M80X2   6g.jpg", status: "valid" },
 { type: "公制外螺纹环规", fileName: "M80X2  LH  6g", instrumentNumber: "TSH_GZ_TR-【M80X2  LH  6g】-142", imagePath: "螺纹规清单/公制外螺纹环规清单表/M80X2   LH   6g.jpg", status: "valid" },
-{ type: "公制外螺纹环规", fileName: "M90X1 6g", instrumentNumber: "TSH_GZ_TR-【M90X1 6g】-143", imagePath: "螺纹规清单/公制外螺纹环规清单表/M90X1  6g.jpg", status: "valid" }
+{ type: "公制外螺纹环规", fileName: "M90X1 6g", instrumentNumber: "TSH_GZ_TR-【M90X1 6g】-143", imagePath: "螺纹规清单/公制外螺纹环规清单表/M90X1  6g.jpg", status: "valid" },
+{ type: "公制外螺纹环规", fileName: "M90X2 6g", instrumentNumber: "TSH_GZ_TR-【M90X2 6g】-144", imagePath: "螺纹规清单/公制外螺纹环规清单表/M90X2 6g.jpg", status: "valid" }
 ];
 
 // 提取M编号
