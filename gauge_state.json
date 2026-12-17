@@ -525,262 +525,297 @@
     }
   },
   "非公制外螺纹环规清单表": {
-    "next_counter": 52,
+    "next_counter": 59,
     "entries": {
-      "0.305-32(8V1)": {
+      "0.75-16(3/4-16) UNJF 3A": {
         "counter": 1,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/0.305-32（8V1）.jpg",
-        "file_hash": "9752640ecf04aed7a19f3e5e9b8939a8"
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/0.75-16（3”4-16）  UNJF  3A.jpg",
+        "file_hash": "888d1aa339d15e8bb947236f47ef7801"
       },
-      "1-11.5(1-11-1/2)NPT": {
+      "0.875-14(7/8-14) UNF 2A": {
         "counter": 2,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1-11.5（1-11-1“2）NPT .jpg",
-        "file_hash": "74c4a3de318b3facac25b4c4377931e0"
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/0.875-14（7”8-14）  UNF 2A.jpg",
+        "file_hash": "4c933bf7e7b38a5744af87699d6bc768"
+      },
+      "1-11.5 NPT": {
+        "counter": 3,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1-11.5  NPT.jpg",
+        "file_hash": "b6353522fb63b89f1fdfee340339ec28"
       },
       "1-14 UNS 2A": {
-        "counter": 3,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1-14 UNS 2A.jpg",
-        "file_hash": "f061e0d982076524466aed97ab55146d"
-      },
-      "1-1/16 - 16(1.0625-16) UN(UNEF) 3A": {
         "counter": 4,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1-1“16 - 16(1.0625-16) UN(UNEF) 3A.jpg",
-        "file_hash": "d24d323c04a298e21900917ec74971d6"
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1-14 UNS 2A.jpg",
+        "file_hash": "886a21f6ae225c1732d0a05adca1dccf"
       },
-      "1-1/2 BSPP(G) 2A": {
+      "1-1/16-16 UN 3A": {
         "counter": 5,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1-1“2 BSPP(G) 2A.jpg",
-        "file_hash": "e9f7c1f0d52e67c7d558e8452fc0ce55"
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1-1”16-16  UN  3A.jpg",
+        "file_hash": "7852685cbe59e2244cae69cb2fed6ebc"
       },
-      "1-1/2-16(1.5-16) UNEF(UN) 2A": {
+      "1-1/2-11.5(1-1/2-11-1/2) NPT": {
         "counter": 6,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1-1“2-16(1.5-16) UNEF(UN) 2A.jpg",
-        "file_hash": "cab6308299231126396e37c5eab8e40e"
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1-1”2-11.5（1-1”2-11-1”2）  NPT.jpg",
+        "file_hash": "81186f49793d9e75d9ce1d93400ec3c6"
       },
-      "1-1/4-11 G(BSPP)": {
+      "1-1/2-16 UN 2A": {
         "counter": 7,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1-1“4-11 G(BSPP).jpg",
-        "file_hash": "f5c229a20bd59e2f12982c2ab1968856"
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1-1”2-16  UN  2A.jpg",
+        "file_hash": "d99d1c4faa214c5f65034b7ac258b2a2"
+      },
+      "1-1/4-11.5(1-1/4-11-1/2) NPT": {
+        "counter": 8,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1-1”4-11.5（1-1”4-11-1”2）  NPT.jpg",
+        "file_hash": "e03409a132606ee6a815acf716e2b08d"
       },
       "1-1/4-12 UNF 2A": {
-        "counter": 8,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1-1“4-12 UNF 2A.jpg",
-        "file_hash": "8ded527f910d719cd62929107ab39375"
-      },
-      "1-1/4 - 11-1/2(1-1/4 - 11.5) NPT 2A": {
         "counter": 9,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1-1”4 - 11-1”2(1-1”4 - 11.5) NPT 2A.jpg",
-        "file_hash": "b265824399234bfd25ed892c059338d0"
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1-1”4-12  UNF 2A.jpg",
+        "file_hash": "24e89e3f151e9009b236796fb88b1ec0"
       },
       "1-20 UNEF 2A": {
         "counter": 10,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1-20 UNEF 2A.jpg",
-        "file_hash": "55cd3542ca0dfe6a8aac96921153639a"
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1-20 UNEF  2A.jpg",
+        "file_hash": "5af569d9e13ff45026a5061db61d23fe"
       },
       "1-3/4-12 UN 3A": {
         "counter": 11,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1-3”4-12 UN 3A.jpg",
-        "file_hash": "8bae0e180044568d17605c0cac82ac26"
-      },
-      "1-5/16-12 UN 2A": {
-        "counter": 12,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1-5“16-12 UN 2A.jpg",
-        "file_hash": "61b32a996a816e916052da7c5c82f993"
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1-3”4-12  UN 3A.jpg",
+        "file_hash": "944176407ccfd61fbdc2de71c0ac19c6"
       },
       "10-32 UNF 2A": {
-        "counter": 13,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/10-32 UNF 2A.jpg",
-        "file_hash": "4c7511d6a26679411e1c8c05db2571a0"
+        "counter": 12,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/10-32  UNF  2A.jpg",
+        "file_hash": "20207805b2ac2ce5f23e35b629fb0abd"
       },
       "15/16-20 UNEF 2A": {
+        "counter": 13,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/15”16-20  UNEF  2A.jpg",
+        "file_hash": "a80c3d3161813cf158c0ed929e2ed252"
+      },
+      "1/2-13 UNC 2A": {
         "counter": 14,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/15”16-20 UNEF 2A.jpg",
-        "file_hash": "2c72914b64837e5c7f8ccbfd9d6311af"
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1”2-13  UNC  2A.jpg",
+        "file_hash": "bfd1aec1db27531d62dcfb37f973cef6"
       },
-      "1/8-27 NPT": {
+      "1/2-14 PT": {
         "counter": 15,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1“8-27 NPT.jpg",
-        "file_hash": "eb89e99251a44a157956910e253887f2"
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1”2-14  PT.jpg",
+        "file_hash": "a93d7b28cd23e56706ce0bf35f8e0d3b"
       },
-      "1/-11 R": {
+      "1/2-20 UNF 2A": {
         "counter": 16,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1”-11 R.jpg",
-        "file_hash": "d5f3d8a4065ebb7821841c5844577c79"
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1”2-20 UNF  2A.jpg",
+        "file_hash": "6dbecf48a36ef68208217e108b1f896e"
       },
-      "1/2 BSP(BSPP)(G)": {
+      "1/4-18 NPT 2A": {
         "counter": 17,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1”2 BSP(BSPP)(G).jpg",
-        "file_hash": "f8159357b83e15e3305e21a7ebcfd5ef"
-      },
-      "1/2-13 UNC 3A": {
-        "counter": 18,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1”2-13 UNC 3A.jpg",
-        "file_hash": "6b149243c3109b329bcf7f279544ae9d"
-      },
-      "1/2-14 PT(RC)": {
-        "counter": 19,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1”2-14 PT(RC).jpg",
-        "file_hash": "f48074f67e65406dcc2dc372e5f2b5c6"
-      },
-      "1/2-20 UNF": {
-        "counter": 20,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1”2-20 UNF.jpg",
-        "file_hash": "2900b13992df497781160ee9d7acfb6f"
-      },
-      "1/4 G (BSPP) A": {
-        "counter": 21,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1”4 G (BSPP) A.jpg",
-        "file_hash": "c5cc54ed34c8ce165d5695554baa473a"
-      },
-      "1/4 G (BSPP)": {
-        "counter": 22,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1”4 G (BSPP).jpg",
-        "file_hash": "3dce57be67ee1c7d30632ddaf21a31ea"
-      },
-      "1/4-18 NPT": {
-        "counter": 23,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1”4-18 NPT.jpg",
-        "file_hash": "06de591ce2ee2eec8e814835e3121421"
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1”4-18  NPT  2A.jpg",
+        "file_hash": "8e28dccc43833ac60d00815290b1801c"
       },
       "1/4-20 UNC 2A": {
-        "counter": 24,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1”4-20 UNC 2A（1）.jpg",
-        "file_hash": "2cbe8248b18efcf86a71c1acdfd30279"
+        "counter": 18,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1”4-20  UNC  2A.jpg",
+        "file_hash": "43a0acac1d1024f5523735eb5cbcaf3c"
       },
       "1/4-28 UNF 2A": {
-        "counter": 25,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1”4-28 UNF 2A.jpg",
-        "file_hash": "6ed9c494b041d43047ab9e0c78702eac"
-      },
-      "1/4-32 UNEF 2A": {
-        "counter": 26,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1”4-32 UNEF 2A.jpg",
-        "file_hash": "eed373b956017e066f7a1926c7e54191"
+        "counter": 19,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1”4-28  UNF  2A.jpg",
+        "file_hash": "7f30dfdef2766bcb2e8fd14f9d86b310"
       },
       "1/4-36 UNS 2A": {
-        "counter": 27,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1”4-36 UNS 2A.jpg",
-        "file_hash": "4b556b802005e91260fd885763e1eaeb"
+        "counter": 20,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1”4-36  UNS 2A.jpg",
+        "file_hash": "45ff9758f7b609c33aade289b65feefa"
       },
-      "1/8 G (BSPP)": {
-        "counter": 28,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1”8 G (BSPP).jpg",
-        "file_hash": "7ebed9c45d0380706e38dd9f4c6f9cb7"
+      "1/8-27 NPT": {
+        "counter": 21,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/1”8-27  NPT.jpg",
+        "file_hash": "3e19612d7f82b18b371f88b6953d9e85"
       },
-      "2/-11 R": {
-        "counter": 29,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/2”-11 R.jpg",
-        "file_hash": "d8c34b19c4e14ef02dadd55239df3b9f"
+      "2-11.5(2-11-1/2) NPT": {
+        "counter": 22,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/2-11.5（2-11-1”2）  NPT.jpg",
+        "file_hash": "0fcc2520ba7c18bca6ce7b7c17673521"
+      },
+      "2-56 UNC 2A": {
+        "counter": 23,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/2-56  UNC  2A.jpg",
+        "file_hash": "638c7be497d4fc0f465ad744366d0d7e"
       },
       "3/4-14 NPS": {
-        "counter": 30,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/3“4-14 NPS.jpg",
-        "file_hash": "f64563fb233c15dd111daec6efe2755e"
-      },
-      "3/4-32 UN 2A": {
-        "counter": 31,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/3”4-32 UN 2A.jpg",
-        "file_hash": "a1b74e8704c941ceb0b399c03a9aa4ad"
+        "counter": 24,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/3”4-14  NPS.jpg",
+        "file_hash": "b2c6b3606beacf9ddd7fc391d7a5a086"
       },
       "3/4-14 NPT": {
-        "counter": 32,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/3”4-14 NPT.jpg",
-        "file_hash": "fdb9a321223f72d2272e834394070be0"
+        "counter": 25,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/3”4-14  NPT.jpg",
+        "file_hash": "1ef04e1758dc392fa9ff3d28d03ec6b3"
       },
       "3/4-16 UNF 2A": {
-        "counter": 33,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/3”4-16 UNF 2A.jpg",
-        "file_hash": "d362edc3eec46fda5c24776cd52ae7d7"
+        "counter": 26,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/3”4-16  UNF 2A.jpg",
+        "file_hash": "f85642e64d897142b0a6c8f254b9550a"
       },
-      "3/8 G (BSPP)": {
-        "counter": 34,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/3”8 G (BSPP).jpg",
-        "file_hash": "d61441c35e62c3ade810584176030639"
+      "3/4-16 UNJF 3A": {
+        "counter": 27,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/3”4-16  UNJF  3A.jpg",
+        "file_hash": "f7455e925ed848cdfe0450c2f26ea0e3"
       },
-      "3/8-16 UNC 3A": {
-        "counter": 35,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/3”8-16 UNC 3A.jpg",
-        "file_hash": "072e95ea435a2ffee24ac4952b71d76f"
+      "3/4-32 UN 2A": {
+        "counter": 28,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/3”4-32 UN 2A.jpg",
+        "file_hash": "0636fcdf5b8e74e440a221e4879ac80a"
+      },
+      "3/8-16 UNC 2A": {
+        "counter": 29,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/3”8-16  UNC  2A.jpg",
+        "file_hash": "b9f912d04a50f35a3966eeb90540f9a0"
+      },
+      "3/8-24 UNF  LH  2A": {
+        "counter": 30,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/3”8-24  UNF   LH   2A.jpg",
+        "file_hash": "a4eda219f59015947be75ed7fe60e5c0"
       },
       "3/8-24 UNF 2A": {
-        "counter": 36,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/3”8-24 UNF 2A.jpg",
-        "file_hash": "428b082d55550bb5f9ef3bd15d2fc24b"
+        "counter": 31,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/3”8-24  UNF  2A.jpg",
+        "file_hash": "5852ca885707c16567445104728adf4a"
       },
       "3/8-32 UNEF 2A": {
-        "counter": 37,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/3”8-32 UNEF 2A.jpg",
-        "file_hash": "78858863433fd546729fc422c61f55c0"
+        "counter": 32,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/3”8-32  UNEF  2A.jpg",
+        "file_hash": "522363733becdc006b9227cc31f74370"
       },
       "4-40 UNC 2A": {
-        "counter": 38,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/4-40 UNC 2A.jpg",
-        "file_hash": "d9781ed58eaa64c3e76292d27153b989"
+        "counter": 33,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/4-40  UNC  2A.jpg",
+        "file_hash": "5ea0889f6ace0671b876a3fe2b6f44ab"
       },
-      "5-11 G A": {
-        "counter": 39,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/5-11 G A.jpg",
-        "file_hash": "e740e280ccebcc5db267d59260a18882"
-      },
-      "50X8 Tr": {
-        "counter": 40,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/50X8 Tr.jpg",
-        "file_hash": "79ce563fcc429f59bfafb20f69ef48ec"
-      },
-      "5/16-18UNC 2A": {
-        "counter": 41,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/5”16-18UNC 2A.jpg",
-        "file_hash": "494c831232ca8d327218d868356b3fbc"
+      "5/16-18 UNC 2A": {
+        "counter": 34,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/5”16-18  UNC  2A.jpg",
+        "file_hash": "f491b7f6656fa5870bfeedda3c14dc7e"
       },
       "5/16-24 UNF 2A": {
-        "counter": 42,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/5”16-24 UNF 2A.jpg",
-        "file_hash": "21cd6d1c0d09ceca5131b39fccb405c8"
+        "counter": 35,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/5”16-24  UNF 2A.jpg",
+        "file_hash": "131cebba1f0f6c8d3cf792ebc46d5e8d"
       },
-      "5/8 G (BSPP)": {
-        "counter": 43,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/5”8 G (BSPP).jpg",
-        "file_hash": "8ec433de3bd09b1a46620250a45dafa8"
-      },
-      "5/8-11 UNC 2A": {
-        "counter": 44,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/5”8-11 UNC 2A.jpg",
-        "file_hash": "84624cb18f61206f1c080c000e875018"
+      "5/18-11 UNC 2A": {
+        "counter": 36,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/5”18-11 UNC 2A.jpg",
+        "file_hash": "935b0c34ec1f2978a50d1f519c1a4bc1"
       },
       "5/8-18 UNF 2A": {
-        "counter": 45,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/5”8-18 UNF 2A.jpg",
-        "file_hash": "a36f884e8dea8dd521d96f0c5c58cd08"
+        "counter": 37,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/5”8-18 UNF  2A.jpg",
+        "file_hash": "89d5d659672dcd3a161308350a139add"
       },
       "6-40 UNF 2A": {
-        "counter": 46,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/6-40 UNF 2A.jpg",
-        "file_hash": "d936fccd6fdc09a69db2c48271ef2d3d"
+        "counter": 38,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/6-40  UNF  2A.jpg",
+        "file_hash": "047415ab23139f45a7abc365f492846b"
       },
-      "7/8-14 (0.875-14)UNF 2A": {
-        "counter": 47,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/7”8-14 (0.875-14)UNF 2A.jpg",
-        "file_hash": "fcd07ab1936ae778106807ecff71a445"
+      "6/9-18 UNJF 3A": {
+        "counter": 39,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/6”9-18  UNJF 3A.jpg",
+        "file_hash": "9aff06be84b76b8f33ca441fd1103cac"
       },
       "7/8-18 UNS 2A": {
-        "counter": 48,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/7”8-18 UNS 2A.jpg",
-        "file_hash": "3e96cfa4d897f5a4a104fb18e3f99443"
+        "counter": 40,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/7”8-18  UNS  2A.jpg",
+        "file_hash": "1dcf7e2a2aa01321baa42dc82cf83cc9"
       },
       "7/8-20 UNEF 2A": {
-        "counter": 49,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/7”8-20 UNEF 2A.jpg",
-        "file_hash": "4a9e640562cc83919fc839aaf9e598bf"
+        "counter": 41,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/7”8-20  UNEF 2A.jpg",
+        "file_hash": "579d140ca3585337d2f3b7b049da2d90"
       },
-      "8-32(0.1640-32) UNJC 3A": {
-        "counter": 50,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/8-32(0.1640-32) UNJC 3A.jpg",
-        "file_hash": "eb98194ee35fe1e1befd55bddeb117f5"
+      "8-32 UNJC 2A": {
+        "counter": 42,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/8-32  UNJC  2A.jpg",
+        "file_hash": "6487df5512d27d69eaa4e880bf4c87fa"
+      },
+      "8V1": {
+        "counter": 43,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/8V1.jpg",
+        "file_hash": "8b695e9d817a72091dd42e52c313dafc"
       },
       "9/16-18 UNF 2A": {
+        "counter": 44,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/9”16-18  UNF  2A.jpg",
+        "file_hash": "9a550b1c0c9fdfd30bc7d58c381dfd57"
+      },
+      "BSP 1/2": {
+        "counter": 45,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/BSP  1”2.jpg",
+        "file_hash": "5198dc9a708a7db1d4ebf5a74111a3c3"
+      },
+      "BSPP 1-1/2": {
+        "counter": 46,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/BSPP  1-1”2.jpg",
+        "file_hash": "6d1ba8d0cb0f2411242752b0f4dd5b43"
+      },
+      "G 1-1/4 A": {
+        "counter": 47,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/G 1-1”4  A.jpg",
+        "file_hash": "70a741d7c7ddfce76be0d1e5d2777de8"
+      },
+      "G 3/8 2A": {
+        "counter": 48,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/G 3”8 2A.jpg",
+        "file_hash": "9d17bcb517e37aeb810f1af89f718760"
+      },
+      "G1/2": {
+        "counter": 49,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/G1”2.jpg",
+        "file_hash": "159b46fe9dc2dd9db5a82f3f0b36041d"
+      },
+      "G1/4 A": {
+        "counter": 50,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/G1”4 A.jpg",
+        "file_hash": "1d6723d806b576e2250f6db932eb372f"
+      },
+      "G1/4 B": {
         "counter": 51,
-        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/9”16-18 UNF 2A.jpg",
-        "file_hash": "03e28ed9090d3d96e1f442a40b718b64"
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/G1”4 B.jpg",
+        "file_hash": "dbea24ee7d83f1272f1d1af5c80cc0c6"
+      },
+      "G1/8": {
+        "counter": 52,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/G1”8.jpg",
+        "file_hash": "9d719c4d639944f7cf8b383cff95e453"
+      },
+      "G5/8": {
+        "counter": 53,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/G5”8.jpg",
+        "file_hash": "6c3ba58a9a86a6afc64cf453625be338"
+      },
+      "R 1-1/4-11": {
+        "counter": 54,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/R 1-1”4-11.jpg",
+        "file_hash": "12e4533a7ddf116f2f6207c7b2ada844"
+      },
+      "R 2-11": {
+        "counter": 55,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/R 2-11.jpg",
+        "file_hash": "d89c7e25960d883c642c17ba1f93eff3"
+      },
+      "R1-11": {
+        "counter": 56,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/R1-11.jpg",
+        "file_hash": "9d39adf4863468d674ca8955d836edd7"
+      },
+      "Tr50X8": {
+        "counter": 57,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/Tr50X8.jpg",
+        "file_hash": "66e0c58a2b5c2cc276d38ffa6f6503eb"
+      },
+      "WJ 4/5X1/36": {
+        "counter": 58,
+        "rel_path": "螺纹规清单/非公制外螺纹环规清单表/WJ  4”5X1”36.jpg",
+        "file_hash": "f47530f187f46659e9a247c737810543"
       }
     }
   },
