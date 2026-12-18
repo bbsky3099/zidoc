@@ -378,6 +378,7 @@ const gaugeData = [
 { type: "公制内螺纹牙规", fileName: "M38X2.5 6H", instrumentNumber: "TSH_GZ_TG-【M38X2.5 6H】-119", imagePath: "螺纹规清单/公制内螺纹牙规清单表/M38X2.5  6H.jpg", status: "valid" },
 { type: "公制内螺纹牙规", fileName: "M39X2 6H", instrumentNumber: "TSH_GZ_TG-【M39X2 6H】-120", imagePath: "螺纹规清单/公制内螺纹牙规清单表/M39X2  6H.jpg", status: "valid" },
 { type: "公制内螺纹牙规", fileName: "M40X1.5 4H", instrumentNumber: "TSH_GZ_TG-【M40X1.5 4H】-146", imagePath: "螺纹规清单/公制内螺纹牙规清单表/M40X1.5 4H.jpg", status: "valid" },
+{ type: "公制内螺纹牙规", fileName: "M40X1.5 6H", instrumentNumber: "TSH_GZ_TG-【M40X1.5 6H】-147", imagePath: "螺纹规清单/公制内螺纹牙规清单表/M40X1.5 6H.jpg", status: "valid" },
 { type: "公制内螺纹牙规", fileName: "M41X0.75 6H", instrumentNumber: "TSH_GZ_TG-【M41X0.75 6H】-121", imagePath: "螺纹规清单/公制内螺纹牙规清单表/M41X0.75  6H.jpg", status: "valid" },
 { type: "公制内螺纹牙规", fileName: "M42X1.5 6H", instrumentNumber: "TSH_GZ_TG-【M42X1.5 6H】-122", imagePath: "螺纹规清单/公制内螺纹牙规清单表/M42X1.5  6H.jpg", status: "valid" },
 { type: "公制内螺纹牙规", fileName: "M44X1 6H", instrumentNumber: "TSH_GZ_TG-【M44X1 6H】-123", imagePath: "螺纹规清单/公制内螺纹牙规清单表/M44X1  6H.jpg", status: "valid" },
