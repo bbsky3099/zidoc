@@ -490,6 +490,7 @@ const gaugeData = [
 { type: "公制外螺纹环规", fileName: "M22X1.5 6g", instrumentNumber: "TSH_GZ_TR-【M22X1.5 6g】-084", imagePath: "螺纹规清单/公制外螺纹环规清单表/M22X1.5  6g.jpg", status: "valid" },
 { type: "公制外螺纹环规", fileName: "M22X2 6g", instrumentNumber: "TSH_GZ_TR-【M22X2 6g】-085", imagePath: "螺纹规清单/公制外螺纹环规清单表/M22X2  6g.jpg", status: "valid" },
 { type: "公制外螺纹环规", fileName: "M22X2.5 6g", instrumentNumber: "TSH_GZ_TR-【M22X2.5 6g】-086", imagePath: "螺纹规清单/公制外螺纹环规清单表/M22X2.5  6g.jpg", status: "valid" },
+{ type: "公制外螺纹环规", fileName: "M23X0.5 6g", instrumentNumber: "TSH_GZ_TR-【M23X0.5 6g】-155", imagePath: "螺纹规清单/公制外螺纹环规清单表/M23X0.5  6g.jpg", status: "valid" },
 { type: "公制外螺纹环规", fileName: "M23X1.5 6g", instrumentNumber: "TSH_GZ_TR-【M23X1.5 6g】-087", imagePath: "螺纹规清单/公制外螺纹环规清单表/M23X1.5  6g.jpg", status: "valid" },
 { type: "公制外螺纹环规", fileName: "M24X1 6g", instrumentNumber: "TSH_GZ_TR-【M24X1 6g】-088", imagePath: "螺纹规清单/公制外螺纹环规清单表/M24X1  6g.jpg", status: "valid" },
 { type: "公制外螺纹环规", fileName: "M24X2 6g", instrumentNumber: "TSH_GZ_TR-【M24X2 6g】-089", imagePath: "螺纹规清单/公制外螺纹环规清单表/M24X2  6g.jpg", status: "valid" },
